@@ -355,6 +355,9 @@ def draw():
     cv.ellipse(560, 664, 216, 118, CREAM, rot=-0.06)
     cv.ellipse(560, 652, 190, 100, C("#f8e8c8"), rot=-0.06)
     cv.ellipse(640, 716, 150, 84, C("#ecd3a8"), rot=-0.06)
+    cv.arc(560, 664, 216, 118, math.pi * 0.15, math.pi * 0.85, 10, C("#d9b078"), rot=-0.06)
+    for (px2, py2) in ((660, 620), (716, 664), (624, 724)):
+        cv.ellipse(px2, py2, 26, 15, C("#e6c491"), rot=-0.4)
     cv.ellipse(430, 606, 96, 62, C("#f8e8c8"), rot=-0.2)
     # near legs: one kicked up relaxed, one stretched out
     cv.path([(676, 742), (742, 640), (820, 646)], 50, FUR)
@@ -396,9 +399,9 @@ def draw():
     cv.path([(300, 520), (216, 424), (128, 396)], 20, ANTLER)
     cv.path([(232, 440), (196, 356), (150, 322)], 14, ANTLER)
     cv.path([(268, 478), (196, 470), (140, 496)], 13, ANTLER)
-    cv.path([(356, 500), (330, 386), (356, 300)], 20, ANTLER)
+    cv.path([(356, 500), (322, 392), (316, 296)], 20, ANTLER)
     cv.path([(338, 398), (282, 332), (228, 322)], 14, ANTLER)
-    cv.path([(348, 344), (392, 282), (430, 252)], 13, ANTLER)
+    cv.path([(318, 344), (272, 286), (222, 268)], 13, ANTLER)
     # flopped ear
     cv.ellipse(402, 586, 58, 30, FUR_D, rot=0.85)
     cv.ellipse(398, 590, 40, 19, PINK, rot=0.85)
@@ -409,6 +412,7 @@ def draw():
     cv.ellipse(316, 602, 126, 110, FUR, rot=0.18)
     cv.ellipse(252, 668, 86, 62, MUZZLE, rot=0.18)
     cv.ellipse(316, 540, 92, 58, FUR_L, rot=0.18)
+    cv.arc(316, 602, 126, 110, math.pi * 0.9, math.pi * 1.9, 9, FUR_D, rot=0.18)
     # glowing red nose
     cv.glow(196, 644, 66, RED_L, 90)
     cv.circle(196, 644, 34, RED)
